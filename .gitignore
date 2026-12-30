@@ -1,0 +1,16 @@
+*.exe
+*.zip
+*.pdb
+*.log
+/deps/
+/design-check/
+/quick-check/
+/v[0-9]*/
+/*.txt
+!/NOTICE.txt
+/*.png
+/art/sample.png
+/.vs/
+/.vscode/
+/bin/
+/obj/
